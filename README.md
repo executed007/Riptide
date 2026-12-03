@@ -21,20 +21,20 @@
 
 ## Features
 
-- **Everything you'd expect from a torrent client.** `.torrent` files and magnet links, trackers, DHT,
+- Protocols: `.torrent` files and magnet links, trackers, DHT,
   peer exchange, local peer discovery, UPnP/NAT-PMP port mapping and web seeds, all powered by
   libtorrent-rasterbar 2.1 (the same engine as Deluge and qBittorrent).
-- **A clean, native interface.** Two-line rows show what matters ("394 MB of 735 MB · 1m left · 69 peers"),
+- Interface: two-line rows show what matters ("394 MB of 735 MB · 1m left · 69 peers"),
   with slim progress bars, live speeds and colour-coded states that adapt to light and dark mode.
-- **Inspector.** Progress ring, pause/resume, stat tiles and Info / Files / Peers / Trackers tabs. Choose
+- Inspector: progress ring, pause/resume, stat tiles and Info / Files / Peers / Trackers tabs. Choose
   per-file priorities (skip, normal, high) and see which peers you're downloading from.
-- **Powerful search.** Type comma-separated keywords; every keyword must match, and each can match the
+- Search: type comma-separated keywords; every keyword must match, and each can match the
   name, state, any tracker, the info hash, the tracker status or any file inside the torrent.
   `iso, seeding, debian.org` finds seeding torrents from Debian's tracker containing an `.iso`.
-- **Sidebar filters** by state and by tracker, with live counts, plus a transfer and DHT status summary.
-- **Picks up where it left off.** Every torrent and its progress is saved (on quit, on completion and
+- Sidebar filters by state and by tracker, with live counts, plus a transfer and DHT status summary.
+- Session restore: every torrent and its progress is saved (on quit, on completion and
   every two minutes) and restored on launch.
-- **Fits into macOS.** Drag and drop `.torrent` files, click magnet links in your browser, Show in Finder,
+- macOS integration: drag and drop `.torrent` files, click magnet links in your browser, Show in Finder,
   copy magnet links, keyboard shortcuts (⌘O, ⇧⌘M, ⌫) and a tabbed Settings window for download folder,
   speed limits and listening port.
 
